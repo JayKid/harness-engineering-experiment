@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+app/*.egg-info/
+
+# Trace logs (produced by `digest --trace` and scripts/repro.sh)
+.trace.log
+**/.trace.log
+
+# Local env / scratch
+.env
+.DS_Store
