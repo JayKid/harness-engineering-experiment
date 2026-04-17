@@ -29,7 +29,7 @@ It parses these files:
 1. **Resource files**: `resources/*.md` (excluding `resources/README.md`).
 2. **Initiative READMEs**: `initiatives/*/README.md` (excluding `initiatives/README.md`).
 
-### Resource frontmatter (from [`templates/resource-entry.md`](../../../templates/resource-entry.md))
+### Resource frontmatter (from the `templates/resource-entry.md` template in the original research repo)
 
 Each `resources/*.md` file contains **multiple** resource blocks separated by `---` YAML delimiters. Each block looks like:
 
@@ -48,7 +48,7 @@ status: to-read
 
 The 1-3 line takeaway is the text between the closing `---` of the frontmatter and the next opening `---` (or end of file).
 
-### Initiative frontmatter (from [`templates/initiative.md`](../../../templates/initiative.md))
+### Initiative frontmatter (from the `templates/initiative.md` template in the original research repo)
 
 Each `initiatives/NNN-*/README.md` starts with frontmatter:
 

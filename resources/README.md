@@ -1,6 +1,6 @@
 # Example resources
 
-Sample resource index used to exercise the `digest` CLI in this self-contained project. This is **demo data**, not a curated list. For the real research index, see the sibling [`project-dieci`](../../../project-dieci/) repo's `resources/` folder.
+Sample resource index used to exercise the `digest` CLI in this self-contained project. This is **demo data**, not a curated list — it exists only so `make test` and the CLI can run here without external dependencies.
 
 Each `*.md` file contains one or more `---`-delimited YAML frontmatter blocks followed by a short takeaway. See [`app/SPEC.md`](../app/SPEC.md) for the parser's exact expectations.
 
